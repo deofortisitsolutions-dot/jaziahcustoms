@@ -16,6 +16,8 @@ Starter application for a Philippine small business covering employee records, a
 6. Run `php artisan migrate`.
 7. Run `php artisan serve` and open `http://127.0.0.1:8000`.
 
+For Apache hosting, point the domain or subdomain document root to the project's `public` directory (not the repository root). The included `public/.htaccess` forwards routes such as `/login` to Laravel's front controller. Enable `mod_rewrite` and allow `.htaccess` overrides for the directory.
+
 For SQLite, set `DB_CONNECTION=sqlite`, set `DB_DATABASE` to the absolute path of `database/database.sqlite`, and create that empty file before migrating.
 
 ## Modules included
